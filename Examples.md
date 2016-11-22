@@ -1,5 +1,3 @@
-Welcome to the eisenscript wiki!
-
 I just created this page to point to some examples I made using eisenscript.
 The source code of those examples can be downloaded using the developer tools. I have changed several files - mainly introduced new geometries, added CSG (since I liked that a lot in POV ray), modified the render and main.js files.
 
